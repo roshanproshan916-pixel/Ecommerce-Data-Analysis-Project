@@ -401,9 +401,10 @@ These four key charts are also available with shorter filenames for quick access
 Ecommerce-Data-Analysis/
 │
 ├── E-commerce_Sales_Analysis.ipynb
-├── E-commerce_dataset.csv
-├── Ecommerce_Graph_Visualizations.pdf
-├── Final_Project_Report.pdf
+├── E-commerce_dataset_ uncleaned
+├── Ecommerce_Cleaned_Dataset
+├── Screenshots
+├── SRS Document
 ├── README.md
 ├── requirements.txt
 │
