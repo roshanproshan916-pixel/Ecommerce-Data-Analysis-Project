@@ -451,6 +451,4 @@ The analysis helps identify important business patterns and demonstrates how dat
 
 ---
 
-<p align="center">
-  <b>Developed as a BCA Final Year Data Analytics Project</b>
-</p>
+
