@@ -400,7 +400,7 @@ These four key charts are also available with shorter filenames for quick access
 ```text
 Ecommerce-Data-Analysis/
 │
-├── E-commerce_Sales_Analysis.ipynb
+├── E-commerce Sales, Customer Behaviour and Delivery Performance Analysis using Python 
 ├── E-commerce_dataset_ uncleaned
 ├── Ecommerce_Cleaned_Dataset
 ├── Screenshots
