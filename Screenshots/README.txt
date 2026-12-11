@@ -191,7 +191,7 @@ Based on the exploratory data analysis and visualizations, the following insight
 
 ## 📸 Project Screenshots
 
-All **40 chart images** are included below. The images are stored in the repository's `Screenshots` folder and are embedded using relative paths, so GitHub will display them directly in this README.
+All 40 visualizations are embedded below. The image links use the relative `Screenshots/` folder path. Make sure the PNG files are uploaded into a folder named exactly `Screenshots` in the repository root.
 
 ### Outlier Detection
 
@@ -243,8 +243,6 @@ All **40 chart images** are included below. The images are stored in the reposit
 
 ![Outlier Detection – Profit](Screenshots/Visualization_12_Outlier_Detection_Profit.png)
 
----
-
 ### Distribution and Frequency Analysis
 
 **13. Age Distribution**
@@ -283,9 +281,7 @@ All **40 chart images** are included below. The images are stored in the reposit
 
 ![Delivery Status Distribution](Screenshots/Visualization_21_Delivery_Status_Distribution.png)
 
----
-
-### Bivariate Analysis
+### Bivariate and Multivariate Analysis
 
 **22. Sales vs Profit**
 
@@ -311,7 +307,9 @@ All **40 chart images** are included below. The images are stored in the reposit
 
 ![Sales Distribution by Delivery Status](Screenshots/Visualization_27_Sales_Distribution_by_Delivery_Status.png)
 
----
+**28. Correlation Heatmap of E-commerce Variables**
+
+![Correlation Heatmap of E-commerce Variables](Screenshots/Visualization_28_Correlation_Heatmap_of_E_commerce_Variables.png)
 
 ### Interactive Plotly Visualizations
 
@@ -330,8 +328,6 @@ All **40 chart images** are included below. The images are stored in the reposit
 **32. Interactive Sales by Delivery Status**
 
 ![Interactive Sales by Delivery Status](Screenshots/Visualization_32_Interactive_Sales_by_Delivery_Status.png)
-
----
 
 ### Customer, Sales and Delivery Business Analysis
 
@@ -359,8 +355,6 @@ All **40 chart images** are included below. The images are stored in the reposit
 
 ![Delivery Region vs Delivery Status – Record Count](Screenshots/Visualization_38_Delivery_Region_vs_Delivery_Status_Record_Count.png)
 
----
-
 ### Monthly Sales and Product Profitability
 
 **39. Monthly Sales Trend**
@@ -371,13 +365,9 @@ All **40 chart images** are included below. The images are stored in the reposit
 
 ![Top 10 Product Sub-categories by Total Profit](Screenshots/Visualization_40_Top_10_Product_Sub_categories_by_Total_Profit.png)
 
----
+### Featured Charts
 
-### Featured Business Charts
-
-These four key charts are also available with shorter filenames for quick access:
-
-**Sales Analysis – Monthly Sales Trend**
+**Sales Analysis**
 
 ![Sales Analysis](Screenshots/Sales_Analysis.png)
 
@@ -389,21 +379,20 @@ These four key charts are also available with shorter filenames for quick access
 
 ![Delivery Analysis](Screenshots/Delivery_Analysis.png)
 
-**Product Profitability Analysis – Top 10 Product Sub-categories by Total Profit**
+**Product Profitability Analysis**
 
 ![Product Profitability](Screenshots/Product_Profitability.png)
 
 ---
-
 ## 📁 Project Structure
 
 ```text
-Ecommerce-Data-Analysis/
+Ecommerce-Data-Analysis-Project/
 │
-├── E-commerce_Sales_Analysis.ipynb
-├── E-commerce_dataset.csv
-├── Ecommerce_Graph_Visualizations.pdf
-├── Final_Project_Report.pdf
+├── E-commerce Sales, Customer Behaviour and Delivery Performance Analysis using Python.ipynb
+├── E-commerce_dataset_ uncleaned.csv
+├── Ecommerce_Cleaned_Dataset.csv
+├── SRS Document.pdf
 ├── README.md
 ├── requirements.txt
 │
@@ -412,10 +401,10 @@ Ecommerce-Data-Analysis/
     ├── Customer_Analysis.png
     ├── Delivery_Analysis.png
     ├── Product_Profitability.png
-    ├── Visualization_01_...png
-    ├── Visualization_02_...png
+    ├── Visualization_01_....png
+    ├── Visualization_02_....png
     ├── ...
-    └── Visualization_40_...png
+    └── Visualization_40_....png
 ```
 
 ---
@@ -425,13 +414,13 @@ Ecommerce-Data-Analysis/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/roshanproshan916-pixel/Ecommerce-Data-Analysis-Project.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd Ecommerce-Data-Analysis
+cd Ecommerce-Data-Analysis-Project
 ```
 
 ### 3. Install Required Libraries
@@ -448,7 +437,7 @@ jupyter notebook
 
 ### 5. Open the Notebook
 
-Open `E-commerce_Sales_Analysis.ipynb` and execute the cells sequentially.
+Open `E-commerce Sales, Customer Behaviour and Delivery Performance Analysis using Python.ipynb` and execute the cells sequentially.
 
 ---
 
@@ -462,6 +451,4 @@ The analysis helps identify important business patterns and demonstrates how dat
 
 ---
 
-<p align="center">
-  <b>Developed as a BCA Final Year Data Analytics Project</b>
-</p>
+
