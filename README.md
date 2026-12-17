@@ -1,120 +1,154 @@
+<div align="center">
+
 # 🛒 E-Commerce Sales, Customer Behaviour and Delivery Performance Analysis using Python
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)
-![Status](https://img.shields.io/badge/Project-Completed-success)
+### 📊 Python-Based Data Analytics Project
 
-## 📌 Project Overview
+<p>
+  <img src="https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Data Analysis">
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
+  <img src="https://img.shields.io/badge/Domain-E--Commerce-6C63FF?style=for-the-badge" alt="E-Commerce">
+</p>
 
-This project focuses on analysing e-commerce sales, customer behaviour, product performance, payment methods, and delivery operations using Python.
+**Exploring sales performance • Understanding customer behaviour • Analysing delivery operations**
 
-The main objective is to identify useful business insights from raw e-commerce data through data cleaning, preprocessing, and Exploratory Data Analysis (EDA).
+</div>
 
-The project uses Python libraries to analyse the dataset and understand different patterns in e-commerce business operations.
+---
 
-## 🎯 Project Objectives
+## 📌 1. Project Overview
 
-- Analyse overall e-commerce sales performance.
-- Understand customer purchasing behaviour.
-- Identify product and category performance.
-- Analyse payment methods and order patterns.
-- Examine shipping and delivery performance.
-- Identify potential outliers in the dataset.
-- Generate meaningful business insights from the data.
+This project analyses e-commerce data using Python to gain insights into sales performance, customer purchasing behaviour, product profitability, payment preferences, and delivery operations.
 
-## 📊 Dataset Information
+The work includes data inspection, data cleaning, preprocessing, Exploratory Data Analysis (EDA), statistical analysis, and data visualization. It aims to identify meaningful patterns and trends that support a better understanding of e-commerce business operations.
 
-| Details | Information |
-|---|---|
-| Dataset Name | E-commerce Dataset |
+**Project Type:** Data Analytics  
+**Approach:** Descriptive Analysis  
+**Implementation:** Python and Jupyter Notebook
+
+> This project focuses on data analysis and business insights; it does not build a prediction or machine learning model.
+
+## 🎯 2. Project Objectives
+
+* Analyse overall sales, revenue, cost, and profit performance.
+* Understand customer demographics and purchasing behaviour.
+* Identify top-performing products and sub-categories.
+* Examine customer payment preferences.
+* Analyse customer feedback and order acceptance patterns.
+* Evaluate delivery status and regional delivery performance.
+* Identify monthly and yearly sales trends.
+* Generate meaningful business insights from the dataset.
+
+## 📂 3. Dataset Information
+
+| **Description** | **Details** |
+|:---|:---|
+| Project Domain | E-Commerce / Retail Business Analytics |
 | Original Records | 40,000 |
-| Original Features | 25 |
-| Final Records | 38,528 |
-| Final Features | 31 |
+| Original Features | 25 columns |
+| Final Records | **38,528** |
+| Final Features | **31 columns** |
 | File Format | CSV |
-| Data Type | Uncleaned E-commerce Data |
-| Source | Hugging Face |
+| Dataset Source | Hugging Face – `mikeomike/ecommerce-dataset` |
 
-**Dataset Source:** [Hugging Face – E-commerce Dataset](https://huggingface.co/datasets/mikeomike/ecommerce-dataset)
+The dataset contains information related to customer demographics, product details, order records, pricing, sales, revenue, profit, payment methods, customer feedback, and delivery operations.
 
-## 🛠️ Tools and Technologies
+## 🛠️ 4. Tools and Technologies
 
-- **Programming Language:** Python
-- **Environment:** Jupyter Notebook
-- **Data Manipulation:** Pandas, NumPy
-- **Data Visualization:** Matplotlib, Seaborn, Plotly
+| **Tool / Library** | **Purpose** |
+|:---|:---|
+| Python | Main programming language |
+| Jupyter Notebook | Development environment |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical data visualization |
+| Plotly | Interactive visualizations |
 
-## 🧹 Data Cleaning and Preprocessing
+## 🧹 5. Data Cleaning and Preprocessing
 
-The original dataset contained missing values, duplicate records, inconsistent data, and invalid date sequences.
-
-The following preprocessing activities were performed:
-
-- Checked and handled missing values.
-- Removed duplicate records.
-- Handled missing Customer IDs.
-- Removed records with missing essential dates.
-- Validated chronological date sequences.
-- Converted columns into appropriate data types.
-- Created additional analytical features.
-- Examined potential outliers using the IQR method.
+Data cleaning and preprocessing were performed to improve data quality and prepare the dataset for analysis.
 
 ### Data Cleaning Summary
 
-| Cleaning Activity | Records Removed |
-|---|---:|
-| Missing Customer IDs | 106 |
-| Missing Essential Dates | 693 |
-| Invalid Date Sequences | 673 |
-| **Final Dataset Records** | **38,528** |
+| **Cleaning Activity** | **Records** |
+|:---|---:|
+| Original dataset | 40,000 |
+| Records removed due to missing Customer IDs | 106 |
+| Records removed due to missing essential dates | 693 |
+| Records removed due to invalid chronological date sequences | 673 |
+| **Final working dataset** | **38,528** |
 
-The final cleaned dataset contains **38,528 records and 31 features**.
+### Preprocessing Activities
 
-## 🔍 Exploratory Data Analysis (EDA)
+* Inspected the dataset structure, columns, and data types.
+* Identified and handled missing values.
+* Checked for duplicate records.
+* Removed records with missing essential customer and date information.
+* Standardized categorical values, including gender and payment methods.
+* Converted numerical and date columns into appropriate data types.
+* Validated the chronological order of order, shipping, and delivery dates.
+* Created additional analytical features:
+  - `Order_Month`
+  - `Order_Year`
+  - `Shipping_Days`
+  - `Delivery_Days`
+  - `Total_Delivery_Days`
+  - `Profit_Margin`
+* Examined potential outliers using the Interquartile Range (IQR) method.
 
-Exploratory Data Analysis was performed to understand different aspects of the e-commerce business.
+## 📊 6. Exploratory Data Analysis (EDA)
 
-### 1. Customer Analysis
-- Customer purchasing behaviour.
-- Customer segmentation.
-- Customer order patterns.
+The analysis explores different aspects of e-commerce operations.
 
-### 2. Sales and Product Analysis
-- Overall sales performance.
-- Product category analysis.
-- Product profitability.
-- Sales distribution.
+### 👥 6.1 Customer Analysis
 
-### 3. Payment Analysis
-- Payment method distribution.
-- Payment behaviour.
-- Payment method comparison.
+* Customer age and gender distributions
+* Customer purchasing patterns and purchase frequency
+* Customer feedback distribution
+* Sales analysis by customer age group
 
-### 4. Order and Delivery Analysis
-- Order status analysis.
-- Shipping performance.
-- Delivery duration analysis.
-- Delivery performance evaluation.
+### 💰 6.2 Sales and Product Analysis
 
-### 5. Outlier Analysis
-- Identification of potential outliers.
-- IQR-based outlier examination.
-- Analysis of unusual data values.
+* Sales, revenue, cost, and profit distributions
+* Sales versus profit analysis
+* Discount and profitability analysis
+* Product and sub-category performance
+* Monthly and yearly sales trends
+* State-wise sales and profit analysis
 
-## 📈 Key Areas of Analysis
+### 💳 6.3 Payment Analysis
 
-The project focuses on the following business areas:
+* Payment method frequency
+* Comparison of payment preferences
+* Average profit by payment method
 
-- Sales Performance
-- Customer Behaviour
-- Product Profitability
-- Payment Methods
-- Order Status
-- Shipping Performance
-- Delivery Performance
-- Potential Outlier Analysis
+### 🚚 6.4 Order and Delivery Analysis
 
-## 📁 Project Structure
+* Order acceptance and decline analysis
+* Delivery status distribution
+* Regional delivery performance
+* Delivery region versus delivery status
+* Delivery duration analysis using valid chronological date records
+
+### 📈 6.5 Interactive Data Visualization
+
+Interactive visualizations were created using Plotly to explore sales distributions, payment methods, sales and profit relationships, and sales across delivery-status categories.
+
+## 💡 7. Key Areas of Analysis
+
+The project focuses on identifying:
+
+* Products and sub-categories contributing to higher sales and profit.
+* Customer purchasing patterns across different age groups.
+* Differences in payment method preferences.
+* Customer feedback and order acceptance patterns.
+* Regional differences in delivery performance.
+* Monthly and yearly changes in sales performance.
+
+The findings are descriptive and reflect the records available in the dataset. They do not establish causal relationships or predict future outcomes.
+
+## 📁 8. Project Structure
 
 ```text
 Ecommerce-Data-Analysis-Project/
@@ -127,7 +161,9 @@ Ecommerce-Data-Analysis-Project/
 └── requirements.txt
 ```
 
-## ▶️ How to Run the Project
+## 🚀 9. How to Run the Project
+
+Follow these steps to run the project on your local system.
 
 ### Step 1: Clone the Repository
 
@@ -135,13 +171,13 @@ Ecommerce-Data-Analysis-Project/
 git clone https://github.com/roshanproshan916-pixel/Ecommerce-Data-Analysis-Project.git
 ```
 
-### Step 2: Open the Project Folder
+### Step 2: Navigate to the Project Folder
 
 ```bash
 cd Ecommerce-Data-Analysis-Project
 ```
 
-### Step 3: Install Required Libraries
+### Step 3: Install the Required Libraries
 
 ```bash
 pip install -r requirements.txt
@@ -153,19 +189,24 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-### Step 5: Open the Notebook
+### Step 5: Open the Project Notebook
 
-Open the following file:
+Open the following notebook in Jupyter:
 
 `E-commerce Sales, Customer Behaviour and Delivery Performance Analysis using Python.ipynb`
 
-Run the notebook cells to explore the complete data analysis process.
+Run the notebook cells sequentially to perform the data cleaning, preprocessing, analysis, and visualization.
 
-## 📝 Conclusion
+> **Note:** Ensure that the CSV dataset files are available in the locations specified in the notebook. If necessary, update the file paths to match your local project folder.
 
-This project demonstrates how Python can be used for e-commerce data analysis. Through data cleaning, preprocessing, and Exploratory Data Analysis, meaningful insights were identified from the dataset.
+## 🏁 10. Conclusion
 
-The analysis helps understand sales performance, customer behaviour, product profitability, and delivery operations. These insights can support better business understanding and data-driven decision-making.
+This project demonstrates the practical application of Python in e-commerce data analytics. Through data cleaning, preprocessing, exploratory data analysis, and visualization, it examines sales performance, customer behaviour, product profitability, payment preferences, and delivery operations.
+
+The analysis provides a descriptive overview of the available business data and demonstrates how Python-based analytical techniques can support a better understanding of e-commerce operations.
 
 ---
 
+
+
+</div>
