@@ -42,12 +42,14 @@ The dataset includes customer details, product information, order records, prici
 
 ## Data Cleaning and Preprocessing
 
-The notebook covers the following tasks:
+The notebook covers the following tasks. From the original 40,000 records, 106 records with missing Customer IDs, 693 records with missing essential dates, and 673 records with invalid chronological date sequences were removed. The final working dataset contains **38,528 records and 31 columns**.
 
 - Inspected dataset structure, columns, and data types.
 - Identified and handled missing values.
 - Checked for duplicate records.
-- Removed records with missing essential customer and date information.
+- Removed 106 records with missing Customer IDs.
+- Removed 693 records with missing essential date values.
+- Removed 673 records containing invalid chronological date sequences.
 - Standardized categorical values, including gender and payment methods.
 - Converted numerical and date columns into appropriate data types.
 - Checked chronological consistency between order, shipping, and delivery dates.
