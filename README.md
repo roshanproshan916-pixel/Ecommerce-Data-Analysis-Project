@@ -191,179 +191,179 @@ Based on the exploratory data analysis and visualizations, the following insight
 
 ## 📸 Project Screenshots
 
-All 40 visualizations are embedded below. The image links use the relative `Screenshots/` folder path. Make sure the PNG files are uploaded into a folder named exactly `Screenshots` in the repository root.
+All 40 graph images are listed below. Extract `Ecommerce_Project_Graphs.zip` and upload the 40 PNG files into the repository's `Screenshots/` folder. The image links below use the exact filenames included in the ZIP.
 
 ### Outlier Detection
 
 **1. Outlier Detection – Age**
 
-![Outlier Detection – Age](Screenshots/Visualization_01_Outlier_Detection_Age.png)
+![Outlier Detection – Age](Screenshots/01_Outlier_Detection_Age.png)
 
 **2. Outlier Detection – App Usage Hours**
 
-![Outlier Detection – App Usage Hours](Screenshots/Visualization_02_Outlier_Detection_App_Usage_Hours.png)
+![Outlier Detection – App Usage Hours](Screenshots/02_Outlier_Detection_App_Usage_Hours.png)
 
 **3. Outlier Detection – Number of Times Ordered**
 
-![Outlier Detection – Number of Times Ordered](Screenshots/Visualization_03_Outlier_Detection_Number_of_Times_Ordered.png)
+![Outlier Detection – Number of Times Ordered](Screenshots/03_Outlier_Detection_Order_Frequency.png)
 
 **4. Outlier Detection – Product Real Price**
 
-![Outlier Detection – Product Real Price](Screenshots/Visualization_04_Outlier_Detection_Product_Real_Price.png)
+![Outlier Detection – Product Real Price](Screenshots/04_Outlier_Detection_Product_Real_Price.png)
 
 **5. Outlier Detection – Product Marketing Price**
 
-![Outlier Detection – Product Marketing Price](Screenshots/Visualization_05_Outlier_Detection_Product_Marketing_Price.png)
+![Outlier Detection – Product Marketing Price](Screenshots/05_Outlier_Detection_Product_Marketing_Price.png)
 
 **6. Outlier Detection – Quantity**
 
-![Outlier Detection – Quantity](Screenshots/Visualization_06_Outlier_Detection_Quantity.png)
+![Outlier Detection – Quantity](Screenshots/06_Outlier_Detection_Quantity.png)
 
 **7. Outlier Detection – Discount**
 
-![Outlier Detection – Discount](Screenshots/Visualization_07_Outlier_Detection_Discount.png)
+![Outlier Detection – Discount](Screenshots/07_Outlier_Detection_Discount.png)
 
 **8. Outlier Detection – Delivery Charge**
 
-![Outlier Detection – Delivery Charge](Screenshots/Visualization_08_Outlier_Detection_Delivery_Charge.png)
+![Outlier Detection – Delivery Charge](Screenshots/08_Outlier_Detection_Delivery_Charge.png)
 
 **9. Outlier Detection – Sales**
 
-![Outlier Detection – Sales](Screenshots/Visualization_09_Outlier_Detection_Sales.png)
+![Outlier Detection – Sales](Screenshots/09_Outlier_Detection_Sales.png)
 
 **10. Outlier Detection – Cost**
 
-![Outlier Detection – Cost](Screenshots/Visualization_10_Outlier_Detection_Cost.png)
+![Outlier Detection – Cost](Screenshots/10_Outlier_Detection_Cost.png)
 
 **11. Outlier Detection – Revenue**
 
-![Outlier Detection – Revenue](Screenshots/Visualization_11_Outlier_Detection_Revenue.png)
+![Outlier Detection – Revenue](Screenshots/11_Outlier_Detection_Revenue.png)
 
 **12. Outlier Detection – Profit**
 
-![Outlier Detection – Profit](Screenshots/Visualization_12_Outlier_Detection_Profit.png)
+![Outlier Detection – Profit](Screenshots/12_Outlier_Detection_Profit.png)
 
 ### Distribution and Frequency Analysis
 
 **13. Age Distribution**
 
-![Age Distribution](Screenshots/Visualization_13_Age_Distribution.png)
+![Age Distribution](Screenshots/13_Age_Distribution.png)
 
 **14. Sales Distribution – Zoomed View**
 
-![Sales Distribution – Zoomed View](Screenshots/Visualization_14_Sales_Distribution_Zoomed_View.png)
+![Sales Distribution – Zoomed View](Screenshots/14_Sales_Distribution_Zoomed_View.png)
 
 **15. Profit Distribution – Zoomed View**
 
-![Profit Distribution – Zoomed View](Screenshots/Visualization_15_Profit_Distribution_Zoomed_View.png)
+![Profit Distribution – Zoomed View](Screenshots/15_Profit_Distribution_Zoomed_View.png)
 
 **16. Discount Distribution**
 
-![Discount Distribution](Screenshots/Visualization_16_Discount_Distribution.png)
+![Discount Distribution](Screenshots/16_Discount_Distribution.png)
 
 **17. Customer Gender Frequency**
 
-![Customer Gender Frequency](Screenshots/Visualization_17_Customer_Gender_Frequency.png)
+![Customer Gender Frequency](Screenshots/17_Customer_Gender_Frequency.png)
 
 **18. Payment Mode Frequency**
 
-![Payment Mode Frequency](Screenshots/Visualization_18_Payment_Mode_Frequency.png)
+![Payment Mode Frequency](Screenshots/18_Payment_Mode_Frequency.png)
 
 **19. Delivery Status Frequency**
 
-![Delivery Status Frequency](Screenshots/Visualization_19_Delivery_Status_Frequency.png)
+![Delivery Status Frequency](Screenshots/19_Delivery_Status_Frequency.png)
 
 **20. Gender Distribution**
 
-![Gender Distribution](Screenshots/Visualization_20_Gender_Distribution.png)
+![Gender Distribution](Screenshots/20_Gender_Distribution.png)
 
 **21. Delivery Status Distribution**
 
-![Delivery Status Distribution](Screenshots/Visualization_21_Delivery_Status_Distribution.png)
+![Delivery Status Distribution](Screenshots/21_Delivery_Status_Distribution.png)
 
 ### Bivariate and Multivariate Analysis
 
 **22. Sales vs Profit**
 
-![Sales vs Profit](Screenshots/Visualization_22_Sales_vs_Profit.png)
+![Sales vs Profit](Screenshots/22_Sales_vs_Profit.png)
 
 **23. Discount vs Profit**
 
-![Discount vs Profit](Screenshots/Visualization_23_Discount_vs_Profit.png)
+![Discount vs Profit](Screenshots/23_Discount_vs_Profit.png)
 
 **24. Product Real Price vs Sales**
 
-![Product Real Price vs Sales](Screenshots/Visualization_24_Product_Real_Price_vs_Sales.png)
+![Product Real Price vs Sales](Screenshots/24_Product_Real_Price_vs_Sales.png)
 
 **25. Average Profit by Payment Mode**
 
-![Average Profit by Payment Mode](Screenshots/Visualization_25_Average_Profit_by_Payment_Mode.png)
+![Average Profit by Payment Mode](Screenshots/25_Average_Profit_by_Payment_Mode.png)
 
 **26. Top Product Sub-categories by Average Sales**
 
-![Top Product Sub-categories by Average Sales](Screenshots/Visualization_26_Top_Product_Sub_categories_by_Average_Sales.png)
+![Top Product Sub-categories by Average Sales](Screenshots/26_Average_Sales_by_Product_Subcategory.png)
 
 **27. Sales Distribution by Delivery Status**
 
-![Sales Distribution by Delivery Status](Screenshots/Visualization_27_Sales_Distribution_by_Delivery_Status.png)
+![Sales Distribution by Delivery Status](Screenshots/27_Sales_Distribution_by_Delivery_Status.png)
 
 **28. Correlation Heatmap of E-commerce Variables**
 
-![Correlation Heatmap of E-commerce Variables](Screenshots/Visualization_28_Correlation_Heatmap_of_E_commerce_Variables.png)
+![Correlation Heatmap of E-commerce Variables](Screenshots/28_Correlation_Heatmap.png)
 
 ### Interactive Plotly Visualizations
 
 **29. Interactive Sales Distribution**
 
-![Interactive Sales Distribution](Screenshots/Visualization_29_Interactive_Sales_Distribution.png)
+![Interactive Sales Distribution](Screenshots/29_Interactive_Sales_Distribution.png)
 
 **30. Interactive Payment Mode Distribution**
 
-![Interactive Payment Mode Distribution](Screenshots/Visualization_30_Interactive_Payment_Mode_Distribution.png)
+![Interactive Payment Mode Distribution](Screenshots/30_Interactive_Payment_Mode_Distribution.png)
 
 **31. Interactive Sales vs Profit**
 
-![Interactive Sales vs Profit](Screenshots/Visualization_31_Interactive_Sales_vs_Profit.png)
+![Interactive Sales vs Profit](Screenshots/31_Interactive_Sales_vs_Profit.png)
 
 **32. Interactive Sales by Delivery Status**
 
-![Interactive Sales by Delivery Status](Screenshots/Visualization_32_Interactive_Sales_by_Delivery_Status.png)
+![Interactive Sales by Delivery Status](Screenshots/32_Interactive_Sales_by_Delivery_Status.png)
 
 ### Customer, Sales and Delivery Business Analysis
 
 **33. Customer Feedback Distribution**
 
-![Customer Feedback Distribution](Screenshots/Visualization_33_Customer_Feedback_Distribution.png)
+![Customer Feedback Distribution](Screenshots/33_Customer_Feedback_Distribution.png)
 
 **34. Order Acceptance vs Decline Counts**
 
-![Order Acceptance vs Decline Counts](Screenshots/Visualization_34_Order_Acceptance_vs_Decline_Counts.png)
+![Order Acceptance vs Decline Counts](Screenshots/34_Order_Acceptance_vs_Decline_Counts.png)
 
 **35. Total Sales by Customer Age Group**
 
-![Total Sales by Customer Age Group](Screenshots/Visualization_35_Total_Sales_by_Customer_Age_Group.png)
+![Total Sales by Customer Age Group](Screenshots/35_Total_Sales_by_Customer_Age_Group.png)
 
 **36. Average Delivery Time by Region**
 
-![Average Delivery Time by Region](Screenshots/Visualization_36_Average_Delivery_Time_by_Region.png)
+![Average Delivery Time by Region](Screenshots/36_Regional_Delivery_Performance.png)
 
 **37. Order Records by Delivery Status**
 
-![Order Records by Delivery Status](Screenshots/Visualization_37_Order_Records_by_Delivery_Status.png)
+![Order Records by Delivery Status](Screenshots/37_Order_Records_by_Delivery_Status.png)
 
 **38. Delivery Region vs Delivery Status – Record Count**
 
-![Delivery Region vs Delivery Status – Record Count](Screenshots/Visualization_38_Delivery_Region_vs_Delivery_Status_Record_Count.png)
+![Delivery Region vs Delivery Status – Record Count](Screenshots/38_Delivery_Region_vs_Delivery_Status.png)
 
 ### Monthly Sales and Product Profitability
 
 **39. Monthly Sales Trend**
 
-![Monthly Sales Trend](Screenshots/Visualization_39_Monthly_Sales_Trend.png)
+![Monthly Sales Trend](Screenshots/39_Monthly_Sales_Trend.png)
 
 **40. Top 10 Product Sub-categories by Total Profit**
 
-![Top 10 Product Sub-categories by Total Profit](Screenshots/Visualization_40_Top_10_Product_Sub_categories_by_Total_Profit.png)
+![Top 10 Product Sub-categories by Total Profit](Screenshots/40_Top_10_Product_Subcategories_by_Total_Profit.png)
 
 ### Featured Charts
 
@@ -395,16 +395,17 @@ Ecommerce-Data-Analysis-Project/
 ├── SRS Document.pdf
 ├── README.md
 ├── requirements.txt
+├── Ecommerce_Project_Graphs.zip
 │
 └── Screenshots/
     ├── Sales_Analysis.png
     ├── Customer_Analysis.png
     ├── Delivery_Analysis.png
     ├── Product_Profitability.png
-    ├── Visualization_01_....png
-    ├── Visualization_02_....png
+    ├── 01_Outlier_Detection_Age.png
+    ├── 02_Outlier_Detection_App_Usage_Hours.png
     ├── ...
-    └── Visualization_40_....png
+    └── 40_Top_10_Product_Subcategories_by_Total_Profit.png
 ```
 
 ---
